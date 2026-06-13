@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GUPS KOOKKAMPALAYAM</title>
+
+<style>
+ /* Scrolling Container */
+        .scroll-container {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            margin-top: 20px;
+        }
+
+        .scroll-content {
+            display: inline-block;
+            animation: scroll 20s linear infinite;
+        }
+
+        .scroll-content img {
+            width: 300px;
+            height: 300px;
+            margin: 0 10px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        /* Animation */
+        @keyframes scroll {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        .blink-img {
+          width: 150px;
+          animation: blink is infinite;
+          }
+          @keyframes blink {
+            0%  { opacity: 1; }
+            50% { opacity: 0; }`
+            100% { opacity 1; }
+            }
+          
+
+
+
+
+
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* Sticky Navbar */
+.navbar{
+    position:sticky;
+    top:0;
+    background:#0b6e4f;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+    z-index:1000;
+    box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.logo img{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    margin-right:10px;
+}
+
+.menu{
+    display:flex;
+    list-style:none;
+}
+
+.menu li{
+    margin-left:20px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#ffd700;
+}
+
+/* Mobile */
+.menu-btn{
+    display:none;
+    font-size:28px;
+    color:white;
+    cursor:pointer;
+}
+
+#click{
+    display:none;
+}
+
+@media(max-width:768px){
+
+.menu{
+    position:fixed;
+    top:65px;
+    left:-100%;
+    background:#0b6e4f;
+    width:100%;
+    height:100vh;
+    flex-direction:column;
+    text-align:center;
+    transition:0.4s;
+}
+
+.menu li{
+    margin:25px 0;
+}
+
+#click:checked ~ .menu{
+    left:0;
+}
+
+.menu-btn{
+    display:block;
+}
+}
+
+/* Demo Content */
+.hero{
+    text-align:center;
+    padding:10px 10px;
+    background:linear-gradient(to right,#d4fc79,#96e6a1);
+}
+
+.hero h1{
+    color:#0b6e4f;
+}
+
+.section{
+    padding:50px 10px;
+}
+ /* Watermark Styling */
+.watermark {
+    position: fixed;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px; /* Adjust size as needed */
+    opacity: 0.12; /* Makes it faint like a watermark */
+    z-index: -1; /* Puts it behind the other content */
+    pointer-events: none; /* Allows clicking through the image */
+}
+        body { font-family: sans-serif; text-align: center; padding: 20px; }
+        
+        /* School Name Styling */
+        h1 { color: #2c3e50; }
+
+        /* Scrolling Container */
+        .scroll-container {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            margin-top: 20px;
+        }
+
+        .scroll-content {
+            display: inline-block;
+            animation: scroll 20s linear infinite;
+        }
+
+        .scroll-content img {
+            width: 300px;
+            height: 300px;
+            margin: 0 10px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        /* Animation */
+        @keyframes scroll {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        .blink-img {
+          width: 150px;
+          animation: blink is infinite;
+          }
+          @keyframes blink {
+            0%  { opacity: 1; }
+            50% { opacity: 0; }`
+            100% { opacity 1; }
+            }
+          .notice-bar{
+             background: #ffeb3b;
+             color: #004;
+             padding: 10px;
+             font-weight: bold;
+             font-size: 18 px;
+             }
+              .scroll-container {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            margin-top: 20px;
+        }
+
+        .scroll-content {
+            display: inline-block;
+            animation: scroll 20s linear infinite;
+        }
+
+        .scroll-content img {
+            width: 200px;
+            height: 200px;
+            margin: 0 10px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        /* Animation */
+        @keyframes scroll {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        .blink-img {
+          width: 150px;
+          animation: blink is infinite;
+          }
+          @keyframes blink {
+            0%  { opacity: 1; }
+            50% { opacity: 0; }`
+            100% { opacity 1; }
+            }
+  
+</style>
+</head>
+
+<body>
+<img src="school-logo.png" alt="School Emblem" class="watermark">
+<nav class="navbar">
+
+<div class="logo">
+<img src="school-logo.png" alt="Logo">
+GUPS KOOKKAMPALAYAM
+</div>
+
+<input type="checkbox" id="click">
+
+<label for="click" class="menu-btn">☰</label>
+
+<ul class="menu">
+<li><a href="#">Home</a></li>
+<li><a href="#">Staff</a></li>
+<li><a href="#">Gallery</a></li>
+<li><a href="#">Achievements</a></li>
+<li><a href="#">Downloads</a></li>
+<li><a href="#">Contact</a></li>
+<li><a href="about.html">About</a></li>
+
+<li><a href="clubs.html">Clubs</a>
+</li>
+</ul>
+
+</nav>
+<div class="notice-bar">
+<marquee behavior="scroll" direction="left">
+📢️IMPORTANT:  1 MILLION TOOFAN GOALS @ WORLD CUP 2026 ON 12 JUNE |PTA MEETING FOR CLASS 5 ON MONDAY....| READING DAY ON JUNE 19.........
+</marquee>
+</div>
+<div class="hero">
+<h1>Welcome to GUPS KOOKKAMPALAYAM</h1>
+<p>Knowledge • Discipline • Excellence</p>
+</div>
+<div class="scroll-container">
+        <div class="scroll-content">
+            <img src="school1.jpg" alt="School Activity 1">
+            <img src="school2.jpg" alt="School Activity 2">
+            <img src="school1.jpg" alt="School Activity 3">
+            <img src="school1.jpg" alt="School Activity 1"> <img src="school2.jpg" alt="School Activity 2">
+        </div>
+    </div>
+
+<div class="section">
+<h2>About School</h2>
+<p><b>പാലക്കാട് ജില്ലയിലെ പാലക്കാട് വിദ്യാഭ്യാസ ജില്ലയിൽ മണ്ണാർക്കാട് ഉപജില്ലയിലെ കൂക്കംപാളയം സ്ഥലത്തുള്ള ഒരു സർക്കാർ വിദ്യാലയമാണ് ഇത് </b> </p>
+</div>
+
+<div class="section">
+<h2>Gallery</h2>
+<p>ഫോട്ടോകൾ ഇവിടെ ചേർക്കാം.</p>
+</div>
+
+<div class="section">
+<h2>Contact</h2>
+<p> Email:gupskkplm@gmail.com </p> <p> Thavalam PO </p> </Attappadi</p>
+
+</div>
+
+
+</body>
+</html>
